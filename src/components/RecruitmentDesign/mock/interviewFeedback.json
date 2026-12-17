@@ -1,0 +1,130 @@
+[
+ {
+  "name": "HR-IFB-2026-0013",
+  "interview": "HR-INT-2026-0013",
+  "applicant_name": "Shantanu Patil",
+  "job_title": "Branch Sales Manager",
+  "interview_round": "Technical round 2",
+  "interviewer": "Tarun Malhotra",
+  "status": "Submitted",
+  "skill_assessment": [
+   {
+    "skill": "Credit risk modelling",
+    "rating": 4
+   },
+   {
+    "skill": "Basel III and RBI norms",
+    "rating": 3
+   },
+   {
+    "skill": "Stakeholder communication",
+    "rating": 5
+   },
+   {
+    "skill": "Problem solving",
+    "rating": 4
+   },
+   {
+    "skill": "Domain depth",
+    "rating": 3
+   }
+  ],
+  "recommendation": "Strong hire",
+  "comments": "Clear grasp of IFRS 9 staging and loss-given-default modelling. Walked through a delinquent NBFC portfolio review without prompting. Would back for the Mumbai team.",
+  "submitted_on": "2026-12-10",
+  "previous_rounds": []
+ },
+ {
+  "name": "HR-IFB-2026-0014",
+  "interview": "HR-INT-2026-0014",
+  "applicant_name": "Sneha Naidu",
+  "job_title": "Branch Sales Manager",
+  "interview_round": "Managerial round",
+  "interviewer": "Rajesh Bhatt",
+  "status": "Submitted",
+  "skill_assessment": [
+   {
+    "skill": "Credit risk modelling",
+    "rating": 4
+   },
+   {
+    "skill": "Basel III and RBI norms",
+    "rating": 3
+   },
+   {
+    "skill": "Stakeholder communication",
+    "rating": 5
+   },
+   {
+    "skill": "Problem solving",
+    "rating": 4
+   },
+   {
+    "skill": "Domain depth",
+    "rating": 3
+   }
+  ],
+  "recommendation": "Hire with reservations",
+  "comments": "Technically sound, but limited exposure to retail unsecured lending. Needs a ramp-up plan for collections analytics.",
+  "submitted_on": "2026-12-10",
+  "previous_rounds": [
+   {
+    "round": "Screening call",
+    "interviewer": "Kavita Deshmukh",
+    "recommendation": "Hire",
+    "rating": 4,
+    "comment": "Good communication, notice period 60 days."
+   }
+  ]
+ },
+ {
+  "name": "HR-IFB-2026-0011",
+  "interview": "HR-INT-2026-0011",
+  "applicant_name": "Sachin Pillai",
+  "job_title": "Branch Sales Manager",
+  "interview_round": "Screening call",
+  "interviewer": "Vikram Chauhan",
+  "status": "Pending",
+  "skill_assessment": [
+   {
+    "skill": "Credit risk modelling",
+    "rating": null
+   },
+   {
+    "skill": "Basel III and RBI norms",
+    "rating": null
+   },
+   {
+    "skill": "Stakeholder communication",
+    "rating": null
+   },
+   {
+    "skill": "Problem solving",
+    "rating": null
+   },
+   {
+    "skill": "Domain depth",
+    "rating": null
+   }
+  ],
+  "recommendation": null,
+  "comments": "",
+  "submitted_on": null,
+  "previous_rounds": [
+   {
+    "round": "Screening call",
+    "interviewer": "Kavita Deshmukh",
+    "recommendation": "Hire",
+    "rating": 4,
+    "comment": "Confident, relevant NBFC background."
+   },
+   {
+    "round": "Technical round 1",
+    "interviewer": "Rajesh Bhatt",
+    "recommendation": "Hire",
+    "rating": 4,
+    "comment": "Solid on scorecards and cut-off tuning."
+   }
+  ]
+ }
+]

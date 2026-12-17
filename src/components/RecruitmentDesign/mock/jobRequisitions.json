@@ -1,0 +1,511 @@
+[
+ {
+  "name": "HR-REQ-2026-0001",
+  "designation": "Senior Credit Risk Analyst",
+  "department": "Credit & Risk",
+  "location": "Mumbai",
+  "no_of_positions": 2,
+  "status": "Pending approval",
+  "requested_by": "Sanjay Rao",
+  "requested_on": "2026-12-02",
+  "expected_by": "2027-01-20",
+  "reason": "Expansion",
+  "budget_ctc_lakhs": 18,
+  "remarks": "Approved by hiring manager and HRBP. Waiting for the TA Head.",
+  "linked_opening": null,
+  "positions": [
+   {
+    "position_id": "POS-1-1",
+    "grade": "G5",
+    "reporting_to": "Sanjay Rao",
+    "status": "Not open"
+   },
+   {
+    "position_id": "POS-1-2",
+    "grade": "G5",
+    "reporting_to": "Sanjay Rao",
+    "status": "Not open"
+   }
+  ],
+  "skills": [
+   "Credit analysis",
+   "Excel"
+  ],
+  "qualification": "Graduate, any stream",
+  "approval_chain": [
+   {
+    "role": "Hiring manager",
+    "who": "Sanjay Rao",
+    "status": "Approved"
+   },
+   {
+    "role": "HRBP",
+    "who": "Farhan Qureshi",
+    "status": "Approved"
+   },
+   {
+    "role": "TA Head",
+    "who": "Sunil Menon",
+    "status": "Pending"
+   }
+  ]
+ },
+ {
+  "name": "HR-REQ-2026-0002",
+  "designation": "Branch Sales Manager",
+  "department": "Retail Lending",
+  "location": "Pune",
+  "no_of_positions": 5,
+  "status": "Approved",
+  "requested_by": "Meera Iyer",
+  "requested_on": "2026-12-03",
+  "expected_by": "2027-01-21",
+  "reason": "Expansion",
+  "budget_ctc_lakhs": 10,
+  "remarks": null,
+  "linked_opening": "HR-OPEN-2026-0002",
+  "positions": [
+   {
+    "position_id": "POS-2-1",
+    "grade": "G5",
+    "reporting_to": "Meera Iyer",
+    "status": "Open"
+   },
+   {
+    "position_id": "POS-2-2",
+    "grade": "G6",
+    "reporting_to": "Meera Iyer",
+    "status": "Filled"
+   },
+   {
+    "position_id": "POS-2-3",
+    "grade": "G6",
+    "reporting_to": "Meera Iyer",
+    "status": "Open"
+   }
+  ],
+  "skills": [
+   "Credit analysis",
+   "Excel",
+   "Communication"
+  ],
+  "qualification": "Graduate, any stream",
+  "approval_chain": [
+   {
+    "role": "Hiring manager",
+    "who": "Meera Iyer",
+    "status": "Approved"
+   },
+   {
+    "role": "HRBP",
+    "who": "Lakshmi Narayanan",
+    "status": "Approved"
+   },
+   {
+    "role": "TA Head",
+    "who": "Sunil Menon",
+    "status": "Approved"
+   }
+  ]
+ },
+ {
+  "name": "HR-REQ-2026-0003",
+  "designation": "Treasury Analyst",
+  "department": "Finance",
+  "location": "Mumbai",
+  "no_of_positions": 1,
+  "status": "Draft",
+  "requested_by": "Tarun Malhotra",
+  "requested_on": "2026-12-04",
+  "expected_by": "2027-01-22",
+  "reason": "Replacement",
+  "budget_ctc_lakhs": 12,
+  "remarks": null,
+  "linked_opening": null,
+  "positions": [
+   {
+    "position_id": "POS-3-1",
+    "grade": "G7",
+    "reporting_to": "Tarun Malhotra",
+    "status": "Not open"
+   }
+  ],
+  "skills": [
+   "Credit analysis",
+   "Excel"
+  ],
+  "qualification": "Graduate, any stream",
+  "approval_chain": [
+   {
+    "role": "Hiring manager",
+    "who": "Tarun Malhotra",
+    "status": "Pending"
+   },
+   {
+    "role": "HRBP",
+    "who": "Farhan Qureshi",
+    "status": "Pending"
+   },
+   {
+    "role": "TA Head",
+    "who": "Sunil Menon",
+    "status": "Pending"
+   }
+  ]
+ },
+ {
+  "name": "HR-REQ-2026-0004",
+  "designation": "Collections Team Lead",
+  "department": "Collections",
+  "location": "Hyderabad",
+  "no_of_positions": 2,
+  "status": "Approved",
+  "requested_by": "Anita Pillai",
+  "requested_on": "2026-12-05",
+  "expected_by": "2027-01-23",
+  "reason": "Replacement",
+  "budget_ctc_lakhs": 7,
+  "remarks": null,
+  "linked_opening": "HR-OPEN-2026-0004",
+  "positions": [
+   {
+    "position_id": "POS-4-1",
+    "grade": "G5",
+    "reporting_to": "Anita Pillai",
+    "status": "Filled"
+   },
+   {
+    "position_id": "POS-4-2",
+    "grade": "G7",
+    "reporting_to": "Anita Pillai",
+    "status": "Open"
+   }
+  ],
+  "skills": [
+   "Credit analysis",
+   "Excel",
+   "Communication"
+  ],
+  "qualification": "Graduate, any stream",
+  "approval_chain": [
+   {
+    "role": "Hiring manager",
+    "who": "Anita Pillai",
+    "status": "Approved"
+   },
+   {
+    "role": "HRBP",
+    "who": "Lakshmi Narayanan",
+    "status": "Approved"
+   },
+   {
+    "role": "TA Head",
+    "who": "Sunil Menon",
+    "status": "Approved"
+   }
+  ]
+ },
+ {
+  "name": "HR-REQ-2026-0005",
+  "designation": "Mobile App Developer",
+  "department": "Technology",
+  "location": "Bengaluru",
+  "no_of_positions": 3,
+  "status": "Sent back",
+  "requested_by": "Vikram Chauhan",
+  "requested_on": "2026-12-06",
+  "expected_by": "2027-01-24",
+  "reason": "New role",
+  "budget_ctc_lakhs": 15,
+  "remarks": "Sent back by HRBP: budget code missing",
+  "linked_opening": null,
+  "positions": [
+   {
+    "position_id": "POS-5-1",
+    "grade": "G5",
+    "reporting_to": "Vikram Chauhan",
+    "status": "Not open"
+   },
+   {
+    "position_id": "POS-5-2",
+    "grade": "G6",
+    "reporting_to": "Vikram Chauhan",
+    "status": "Not open"
+   },
+   {
+    "position_id": "POS-5-3",
+    "grade": "G5",
+    "reporting_to": "Vikram Chauhan",
+    "status": "Not open"
+   }
+  ],
+  "skills": [
+   "Credit analysis",
+   "Excel"
+  ],
+  "qualification": "Graduate, any stream",
+  "approval_chain": [
+   {
+    "role": "Hiring manager",
+    "who": "Vikram Chauhan",
+    "status": "Approved"
+   },
+   {
+    "role": "HRBP",
+    "who": "Farhan Qureshi",
+    "status": "Sent back"
+   },
+   {
+    "role": "TA Head",
+    "who": "Sunil Menon",
+    "status": "Pending"
+   }
+  ]
+ },
+ {
+  "name": "HR-REQ-2026-0006",
+  "designation": "Customer Service Executive",
+  "department": "Operations",
+  "location": "Chennai",
+  "no_of_positions": 8,
+  "status": "Pending approval",
+  "requested_by": "Tarun Malhotra",
+  "requested_on": "2026-12-07",
+  "expected_by": "2027-01-25",
+  "reason": "Replacement",
+  "budget_ctc_lakhs": 3.5,
+  "remarks": "Waiting for TA Head",
+  "linked_opening": null,
+  "positions": [
+   {
+    "position_id": "POS-6-1",
+    "grade": "G7",
+    "reporting_to": "Tarun Malhotra",
+    "status": "Not open"
+   },
+   {
+    "position_id": "POS-6-2",
+    "grade": "G7",
+    "reporting_to": "Tarun Malhotra",
+    "status": "Not open"
+   },
+   {
+    "position_id": "POS-6-3",
+    "grade": "G7",
+    "reporting_to": "Tarun Malhotra",
+    "status": "Not open"
+   }
+  ],
+  "skills": [
+   "Credit analysis",
+   "Excel",
+   "Communication"
+  ],
+  "qualification": "Graduate, any stream",
+  "approval_chain": [
+   {
+    "role": "Hiring manager",
+    "who": "Tarun Malhotra",
+    "status": "Approved"
+   },
+   {
+    "role": "HRBP",
+    "who": "Lakshmi Narayanan",
+    "status": "Pending"
+   },
+   {
+    "role": "TA Head",
+    "who": "Sunil Menon",
+    "status": "Pending"
+   }
+  ]
+ },
+ {
+  "name": "HR-REQ-2026-0007",
+  "designation": "Internal Auditor",
+  "department": "Finance",
+  "location": "Mumbai",
+  "no_of_positions": 1,
+  "status": "Rejected",
+  "requested_by": "Sanjay Rao",
+  "requested_on": "2026-12-08",
+  "expected_by": "2027-01-26",
+  "reason": "Expansion",
+  "budget_ctc_lakhs": 14,
+  "remarks": "Rejected by TA Head: headcount frozen till Q2",
+  "linked_opening": null,
+  "positions": [
+   {
+    "position_id": "POS-7-1",
+    "grade": "G5",
+    "reporting_to": "Sanjay Rao",
+    "status": "Not open"
+   }
+  ],
+  "skills": [
+   "Credit analysis",
+   "Excel"
+  ],
+  "qualification": "Graduate, any stream",
+  "approval_chain": [
+   {
+    "role": "Hiring manager",
+    "who": "Sanjay Rao",
+    "status": "Approved"
+   },
+   {
+    "role": "HRBP",
+    "who": "Farhan Qureshi",
+    "status": "Approved"
+   },
+   {
+    "role": "TA Head",
+    "who": "Sunil Menon",
+    "status": "Rejected"
+   }
+  ]
+ },
+ {
+  "name": "HR-REQ-2026-0008",
+  "designation": "Data Scientist",
+  "department": "Technology",
+  "location": "Bengaluru",
+  "no_of_positions": 2,
+  "status": "Draft",
+  "requested_by": "Vikram Chauhan",
+  "requested_on": "2026-12-09",
+  "expected_by": "2027-01-27",
+  "reason": "Replacement",
+  "budget_ctc_lakhs": 22,
+  "remarks": null,
+  "linked_opening": null,
+  "positions": [
+   {
+    "position_id": "POS-8-1",
+    "grade": "G7",
+    "reporting_to": "Vikram Chauhan",
+    "status": "Not open"
+   },
+   {
+    "position_id": "POS-8-2",
+    "grade": "G5",
+    "reporting_to": "Vikram Chauhan",
+    "status": "Not open"
+   }
+  ],
+  "skills": [
+   "Credit analysis",
+   "Excel",
+   "Communication"
+  ],
+  "qualification": "Graduate, any stream",
+  "approval_chain": [
+   {
+    "role": "Hiring manager",
+    "who": "Vikram Chauhan",
+    "status": "Pending"
+   },
+   {
+    "role": "HRBP",
+    "who": "Lakshmi Narayanan",
+    "status": "Pending"
+   },
+   {
+    "role": "TA Head",
+    "who": "Sunil Menon",
+    "status": "Pending"
+   }
+  ]
+ },
+ {
+  "name": "HR-REQ-2026-0009",
+  "designation": "Legal Counsel",
+  "department": "Credit & Risk",
+  "location": "Mumbai",
+  "no_of_positions": 1,
+  "status": "Pending approval",
+  "requested_by": "Sanjay Rao",
+  "requested_on": "2026-12-10",
+  "expected_by": "2027-01-28",
+  "reason": "New role",
+  "budget_ctc_lakhs": 25,
+  "remarks": "Waiting for HRBP",
+  "linked_opening": null,
+  "positions": [
+   {
+    "position_id": "POS-9-1",
+    "grade": "G7",
+    "reporting_to": "Sanjay Rao",
+    "status": "Not open"
+   }
+  ],
+  "skills": [
+   "Credit analysis",
+   "Excel"
+  ],
+  "qualification": "Graduate, any stream",
+  "approval_chain": [
+   {
+    "role": "Hiring manager",
+    "who": "Sanjay Rao",
+    "status": "Approved"
+   },
+   {
+    "role": "HRBP",
+    "who": "Farhan Qureshi",
+    "status": "Pending"
+   },
+   {
+    "role": "TA Head",
+    "who": "Sunil Menon",
+    "status": "Pending"
+   }
+  ]
+ },
+ {
+  "name": "HR-REQ-2026-0010",
+  "designation": "Regional Credit Head, South",
+  "department": "Retail Lending",
+  "location": "Chennai",
+  "no_of_positions": 1,
+  "status": "Approved",
+  "requested_by": "Meera Iyer",
+  "requested_on": "2026-12-11",
+  "expected_by": "2027-01-29",
+  "reason": "New role",
+  "budget_ctc_lakhs": 45,
+  "remarks": null,
+  "linked_opening": null,
+  "positions": [
+   {
+    "position_id": "POS-10-1",
+    "grade": "G5",
+    "reporting_to": "Meera Iyer",
+    "status": "Filled"
+   }
+  ],
+  "skills": [
+   "Credit analysis",
+   "Excel",
+   "Communication"
+  ],
+  "qualification": "Graduate, any stream",
+  "approval_chain": [
+   {
+    "role": "Hiring manager",
+    "who": "Meera Iyer",
+    "status": "Approved"
+   },
+   {
+    "role": "HRBP",
+    "who": "Lakshmi Narayanan",
+    "status": "Approved"
+   },
+   {
+    "role": "TA Head",
+    "who": "Sunil Menon",
+    "status": "Approved"
+   }
+  ]
+ }
+]

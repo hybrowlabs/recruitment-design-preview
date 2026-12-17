@@ -1,0 +1,314 @@
+[
+ {
+  "name": "HR-SCR-2026-0001",
+  "job_applicant": "HR-APP-2026-00412",
+  "applicant_name": "Aarav Venkataraghavan Subramanian-Iyer",
+  "job_title": "Senior Credit Risk Analyst",
+  "score": 88,
+  "result": "Auto-shortlisted",
+  "evaluated_on": "2026-12-10",
+  "answers": [
+   {
+    "question": "IFRS 9 experience?",
+    "answer": "No",
+    "score": 1
+   },
+   {
+    "question": "Notice period?",
+    "answer": "0 days",
+    "score": 4
+   },
+   {
+    "question": "Willing to relocate?",
+    "answer": "No",
+    "score": 0
+   }
+  ]
+ },
+ {
+  "name": "HR-SCR-2026-0002",
+  "job_applicant": "HR-APP-2026-00413",
+  "applicant_name": "Ananya Menon",
+  "job_title": "Senior Credit Risk Analyst",
+  "score": 76,
+  "result": "Review",
+  "evaluated_on": "2026-12-09",
+  "answers": [
+   {
+    "question": "IFRS 9 experience?",
+    "answer": "Yes, 3 years",
+    "score": 5
+   },
+   {
+    "question": "Notice period?",
+    "answer": "30 days",
+    "score": 4
+   },
+   {
+    "question": "Willing to relocate?",
+    "answer": "Yes",
+    "score": 5
+   }
+  ]
+ },
+ {
+  "name": "HR-SCR-2026-0003",
+  "job_applicant": "HR-APP-2026-00414",
+  "applicant_name": "Rahul Khan",
+  "job_title": "Senior Credit Risk Analyst",
+  "score": 45,
+  "result": "Auto-rejected",
+  "evaluated_on": "2026-12-08",
+  "answers": [
+   {
+    "question": "IFRS 9 experience?",
+    "answer": "Yes, 3 years",
+    "score": 5
+   },
+   {
+    "question": "Notice period?",
+    "answer": "90 days",
+    "score": 1
+   },
+   {
+    "question": "Willing to relocate?",
+    "answer": "Yes",
+    "score": 5
+   }
+  ]
+ },
+ {
+  "name": "HR-SCR-2026-0004",
+  "job_applicant": "HR-APP-2026-00415",
+  "applicant_name": "Ritu Sheikh",
+  "job_title": "Senior Credit Risk Analyst",
+  "score": 92,
+  "result": "Auto-shortlisted",
+  "evaluated_on": "2026-12-07",
+  "answers": [
+   {
+    "question": "IFRS 9 experience?",
+    "answer": "No",
+    "score": 1
+   },
+   {
+    "question": "Notice period?",
+    "answer": "90 days",
+    "score": 1
+   },
+   {
+    "question": "Willing to relocate?",
+    "answer": "Yes",
+    "score": 5
+   }
+  ]
+ },
+ {
+  "name": "HR-SCR-2026-0005",
+  "job_applicant": "HR-APP-2026-00416",
+  "applicant_name": "Siddharth Chawla",
+  "job_title": "Senior Credit Risk Analyst",
+  "score": 61,
+  "result": "Review",
+  "evaluated_on": "2026-12-06",
+  "answers": [
+   {
+    "question": "IFRS 9 experience?",
+    "answer": "Yes, 3 years",
+    "score": 5
+   },
+   {
+    "question": "Notice period?",
+    "answer": "60 days",
+    "score": 4
+   },
+   {
+    "question": "Willing to relocate?",
+    "answer": "No",
+    "score": 0
+   }
+  ]
+ },
+ {
+  "name": "HR-SCR-2026-0006",
+  "job_applicant": "HR-APP-2026-00417",
+  "applicant_name": "Shreya Jain",
+  "job_title": "Senior Credit Risk Analyst",
+  "score": 38,
+  "result": "Auto-rejected",
+  "evaluated_on": "2026-12-10",
+  "answers": [
+   {
+    "question": "IFRS 9 experience?",
+    "answer": "Yes, 3 years",
+    "score": 5
+   },
+   {
+    "question": "Notice period?",
+    "answer": "30 days",
+    "score": 4
+   },
+   {
+    "question": "Willing to relocate?",
+    "answer": "Yes",
+    "score": 5
+   }
+  ]
+ },
+ {
+  "name": "HR-SCR-2026-0007",
+  "job_applicant": "HR-APP-2026-00432",
+  "applicant_name": "Ashwin Joshi",
+  "job_title": "Branch Sales Manager",
+  "score": 70,
+  "result": "Review",
+  "evaluated_on": "2026-12-09",
+  "answers": [
+   {
+    "question": "IFRS 9 experience?",
+    "answer": "No",
+    "score": 1
+   },
+   {
+    "question": "Notice period?",
+    "answer": "60 days",
+    "score": 4
+   },
+   {
+    "question": "Willing to relocate?",
+    "answer": "Yes",
+    "score": 5
+   }
+  ]
+ },
+ {
+  "name": "HR-SCR-2026-0008",
+  "job_applicant": "HR-APP-2026-00433",
+  "applicant_name": "Anjali Shetty",
+  "job_title": "Branch Sales Manager",
+  "score": 83,
+  "result": "Auto-shortlisted",
+  "evaluated_on": "2026-12-08",
+  "answers": [
+   {
+    "question": "IFRS 9 experience?",
+    "answer": "Yes, 3 years",
+    "score": 5
+   },
+   {
+    "question": "Notice period?",
+    "answer": "90 days",
+    "score": 1
+   },
+   {
+    "question": "Willing to relocate?",
+    "answer": "Yes",
+    "score": 5
+   }
+  ]
+ },
+ {
+  "name": "HR-SCR-2026-0009",
+  "job_applicant": "HR-APP-2026-00434",
+  "applicant_name": "Dhruv Kulkarni",
+  "job_title": "Branch Sales Manager",
+  "score": 55,
+  "result": "Review",
+  "evaluated_on": "2026-12-07",
+  "answers": [
+   {
+    "question": "IFRS 9 experience?",
+    "answer": "Yes, 3 years",
+    "score": 5
+   },
+   {
+    "question": "Notice period?",
+    "answer": "30 days",
+    "score": 4
+   },
+   {
+    "question": "Willing to relocate?",
+    "answer": "No",
+    "score": 0
+   }
+  ]
+ },
+ {
+  "name": "HR-SCR-2026-0010",
+  "job_applicant": "HR-APP-2026-00435",
+  "applicant_name": "Nisha Banerjee",
+  "job_title": "Branch Sales Manager",
+  "score": 67,
+  "result": "Review",
+  "evaluated_on": "2026-12-06",
+  "answers": [
+   {
+    "question": "IFRS 9 experience?",
+    "answer": "No",
+    "score": 1
+   },
+   {
+    "question": "Notice period?",
+    "answer": "15 days",
+    "score": 4
+   },
+   {
+    "question": "Willing to relocate?",
+    "answer": "Yes",
+    "score": 5
+   }
+  ]
+ },
+ {
+  "name": "HR-SCR-2026-0011",
+  "job_applicant": "HR-APP-2026-00436",
+  "applicant_name": "Ketan Rao",
+  "job_title": "Branch Sales Manager",
+  "score": 29,
+  "result": "Auto-rejected",
+  "evaluated_on": "2026-12-10",
+  "answers": [
+   {
+    "question": "IFRS 9 experience?",
+    "answer": "Yes, 3 years",
+    "score": 5
+   },
+   {
+    "question": "Notice period?",
+    "answer": "90 days",
+    "score": 1
+   },
+   {
+    "question": "Willing to relocate?",
+    "answer": "Yes",
+    "score": 5
+   }
+  ]
+ },
+ {
+  "name": "HR-SCR-2026-0012",
+  "job_applicant": "HR-APP-2026-00437",
+  "applicant_name": "Sheetal Kapoor",
+  "job_title": "Branch Sales Manager",
+  "score": 74,
+  "result": "Review",
+  "evaluated_on": "2026-12-09",
+  "answers": [
+   {
+    "question": "IFRS 9 experience?",
+    "answer": "Yes, 3 years",
+    "score": 5
+   },
+   {
+    "question": "Notice period?",
+    "answer": "60 days",
+    "score": 4
+   },
+   {
+    "question": "Willing to relocate?",
+    "answer": "Yes",
+    "score": 5
+   }
+  ]
+ }
+]

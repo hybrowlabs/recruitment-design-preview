@@ -1,0 +1,74 @@
+[
+ {
+  "name": "HR-OPEN-2026-0003",
+  "job_title": "Full Stack Developer (React, Python)",
+  "department": "Technology",
+  "location": "Bengaluru",
+  "posted_on": "2026-11-20",
+  "closes_on": "2026-12-31",
+  "eligibility": "Min. 2 years in current grade",
+  "my_application": "Applied",
+  "applied_on": "4 Dec 2026",
+  "applicants": 3
+ },
+ {
+  "name": "HR-OPEN-2026-0005",
+  "job_title": "Data Engineer",
+  "department": "Technology",
+  "location": "Pune",
+  "posted_on": "2026-11-28",
+  "closes_on": "2026-12-31",
+  "eligibility": "Same department only",
+  "my_application": null,
+  "applied_on": null,
+  "applicants": 6
+ },
+ {
+  "name": "HR-OPEN-2026-0008",
+  "job_title": "Compliance Manager",
+  "department": "Credit & Risk",
+  "location": "Mumbai",
+  "posted_on": "2026-11-10",
+  "closes_on": "2026-12-31",
+  "eligibility": "Min. 3 years with Meridian",
+  "my_application": null,
+  "applied_on": null,
+  "applicants": 2
+ },
+ {
+  "name": "HR-OPEN-2026-0011",
+  "job_title": "Operations Analyst",
+  "department": "Operations",
+  "location": "Mumbai",
+  "posted_on": "2026-12-04",
+  "closes_on": "2026-12-31",
+  "eligibility": "Any grade G5 and above",
+  "my_application": "Withdrawn",
+  "applied_on": null,
+  "applicants": 5
+ },
+ {
+  "name": "HR-OPEN-2026-0013",
+  "job_title": "Product Manager, Digital Lending",
+  "department": "Technology",
+  "location": "Mumbai",
+  "posted_on": "2026-09-05",
+  "closes_on": "2026-12-31",
+  "eligibility": "Min. 5 years, manager approval needed",
+  "my_application": null,
+  "applied_on": null,
+  "applicants": 1
+ },
+ {
+  "name": "HR-OPEN-2026-0015",
+  "job_title": "Fraud Risk Analyst",
+  "department": "Credit & Risk",
+  "location": "Pune",
+  "posted_on": "2026-12-06",
+  "closes_on": "2026-12-31",
+  "eligibility": "Open to all",
+  "my_application": "Under review",
+  "applied_on": null,
+  "applicants": 4
+ }
+]

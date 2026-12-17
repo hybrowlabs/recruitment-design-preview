@@ -1,0 +1,66 @@
+[
+ {
+  "name": "HR-GD-2026-0001",
+  "job_opening": "HR-OPEN-2026-0007",
+  "job_title": "Customer Service Executive",
+  "scheduled_on": "2026-12-13",
+  "slot": "11:00 to 12:00",
+  "venue": "Meridian House, Chennai - Training room",
+  "topic": "Digital collections: nudges versus calls",
+  "interviewers": [
+   "Pooja Sethi",
+   "Karthik Subramaniam"
+  ],
+  "status": "Scheduled",
+  "candidates": [
+   {
+    "job_applicant": "HR-APP-2026-00481",
+    "applicant_name": "Trupti Gupta",
+    "scores": null,
+    "remarks": ""
+   },
+   {
+    "job_applicant": "HR-APP-2026-00482",
+    "applicant_name": "Raghav Bhatt",
+    "scores": null,
+    "remarks": ""
+   }
+  ]
+ },
+ {
+  "name": "HR-GD-2026-0002",
+  "job_opening": "HR-OPEN-2026-0004",
+  "job_title": "Collections Team Lead",
+  "scheduled_on": "2026-12-05",
+  "slot": "15:00 to 16:00",
+  "venue": "Video call",
+  "topic": "Reducing 90+ DPD roll rates",
+  "interviewers": [
+   "Anita Pillai",
+   "Rajesh Bhatt"
+  ],
+  "status": "Evaluated",
+  "candidates": [
+   {
+    "job_applicant": "HR-APP-2026-00472",
+    "applicant_name": "Aditya Mehta",
+    "scores": {
+     "communication": 4,
+     "leadership": 3,
+     "analysis": 4
+    },
+    "remarks": "Structured, kept the group on track"
+   },
+   {
+    "job_applicant": "HR-APP-2026-00473",
+    "applicant_name": "Pallavi Menon",
+    "scores": {
+     "communication": 3,
+     "leadership": 4,
+     "analysis": 4
+    },
+    "remarks": "Good ideas, spoke less"
+   }
+  ]
+ }
+]

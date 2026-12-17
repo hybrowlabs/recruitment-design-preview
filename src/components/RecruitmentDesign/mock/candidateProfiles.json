@@ -1,0 +1,388 @@
+[
+ {
+  "job_applicant": "HR-APP-2026-00412",
+  "summary": "Credit risk professional with 5 years across a private bank and an NBFC. Led scorecard refresh for a Rs 4,200 crore retail book.",
+  "education": [
+   {
+    "degree": "MBA, Finance",
+    "institute": "NMIMS, Mumbai",
+    "year": 2016
+   },
+   {
+    "degree": "B.Com",
+    "institute": "University of Pune",
+    "year": 2013
+   }
+  ],
+  "work_history": [
+   {
+    "company": "Cognizant",
+    "title": "Manager, Credit Risk",
+    "from": "Apr 2020",
+    "to": "Present"
+   },
+   {
+    "company": "Axis Bank",
+    "title": "Senior Analyst",
+    "from": "Jul 2016",
+    "to": "Mar 2020"
+   }
+  ],
+  "skills": [
+   "Credit scoring",
+   "IFRS 9",
+   "SQL",
+   "Python",
+   "Basel III",
+   "Portfolio monitoring"
+  ],
+  "screening_answers": [
+   {
+    "question": "Do you have experience with IFRS 9 expected credit loss modelling?",
+    "answer": "Yes, 4 years",
+    "score": 5
+   },
+   {
+    "question": "Current notice period?",
+    "answer": "0 days",
+    "score": 3
+   },
+   {
+    "question": "Willing to relocate to Mumbai?",
+    "answer": "Yes",
+    "score": 5
+   },
+   {
+    "question": "Expected CTC (lakhs)?",
+    "answer": "19.5",
+    "score": 4
+   }
+  ],
+  "screening_score": 82,
+  "screening_result": "Shortlisted",
+  "notes": [
+   {
+    "who": "Kavita Deshmukh",
+    "text": "Referred by Meera Iyer. Prefers hybrid.",
+    "when": "6 Dec 2026, 11:20 am"
+   },
+   {
+    "who": "Rahul Joshi",
+    "text": "@Kavita Deshmukh checked references, all positive.",
+    "when": "9 Dec 2026, 04:05 pm"
+   }
+  ],
+  "timeline": [
+   {
+    "who": "System",
+    "what": "created the application from Careers page",
+    "when": "28 Nov 2026"
+   },
+   {
+    "who": "Kavita Deshmukh",
+    "what": "moved stage Applied to Screening",
+    "when": "30 Nov 2026"
+   },
+   {
+    "who": "Kavita Deshmukh",
+    "what": "moved stage Screening to Shortlisted",
+    "when": "3 Dec 2026"
+   },
+   {
+    "who": "Rahul Joshi",
+    "what": "scheduled Technical round 1 with Rajesh Bhatt",
+    "when": "6 Dec 2026"
+   },
+   {
+    "who": "Rajesh Bhatt",
+    "what": "submitted feedback: Strong hire",
+    "when": "10 Dec 2026"
+   }
+  ],
+  "other_applications": [
+   {
+    "job_title": "Compliance Manager",
+    "status": "Screening",
+    "applied_on": "2 Dec 2026"
+   },
+   {
+    "job_title": "Fraud Risk Analyst",
+    "status": "Rejected",
+    "applied_on": "14 Sep 2026"
+   }
+  ],
+  "bgv": {
+   "status": "Not initiated",
+   "agency": "VerifyRight Services",
+   "initiated_on": null,
+   "items": [
+    {
+     "check": "Identity (Aadhaar, PAN)",
+     "status": "Not initiated"
+    },
+    {
+     "check": "Education",
+     "status": "Pending"
+    },
+    {
+     "check": "Employment (last 2)",
+     "status": "Pending"
+    },
+    {
+     "check": "Criminal record",
+     "status": "Pending"
+    }
+   ]
+  }
+ },
+ {
+  "job_applicant": "HR-APP-2026-00418",
+  "summary": "Retail lending specialist with 9 years in branch credit and portfolio monitoring. Strong with collections analytics.",
+  "education": [
+   {
+    "degree": "MBA, Finance",
+    "institute": "NMIMS, Mumbai",
+    "year": 2016
+   },
+   {
+    "degree": "B.Com",
+    "institute": "University of Pune",
+    "year": 2013
+   }
+  ],
+  "work_history": [
+   {
+    "company": "Cognizant",
+    "title": "Manager, Credit Risk",
+    "from": "Apr 2020",
+    "to": "Present"
+   },
+   {
+    "company": "Axis Bank",
+    "title": "Senior Analyst",
+    "from": "Jul 2016",
+    "to": "Mar 2020"
+   }
+  ],
+  "skills": [
+   "Credit scoring",
+   "IFRS 9",
+   "SQL",
+   "Python",
+   "Basel III",
+   "Portfolio monitoring"
+  ],
+  "screening_answers": [
+   {
+    "question": "Do you have experience with IFRS 9 expected credit loss modelling?",
+    "answer": "Yes, 4 years",
+    "score": 5
+   },
+   {
+    "question": "Current notice period?",
+    "answer": "30 days",
+    "score": 3
+   },
+   {
+    "question": "Willing to relocate to Mumbai?",
+    "answer": "No, Pune only",
+    "score": 1
+   },
+   {
+    "question": "Expected CTC (lakhs)?",
+    "answer": "28",
+    "score": 4
+   }
+  ],
+  "screening_score": 64,
+  "screening_result": "Review",
+  "notes": [
+   {
+    "who": "Kavita Deshmukh",
+    "text": "Referred by Meera Iyer. Prefers hybrid.",
+    "when": "6 Dec 2026, 11:20 am"
+   },
+   {
+    "who": "Rahul Joshi",
+    "text": "@Kavita Deshmukh checked references, all positive.",
+    "when": "9 Dec 2026, 04:05 pm"
+   }
+  ],
+  "timeline": [
+   {
+    "who": "System",
+    "what": "created the application from Careers page",
+    "when": "28 Nov 2026"
+   },
+   {
+    "who": "Kavita Deshmukh",
+    "what": "moved stage Applied to Screening",
+    "when": "30 Nov 2026"
+   },
+   {
+    "who": "Kavita Deshmukh",
+    "what": "moved stage Screening to Shortlisted",
+    "when": "3 Dec 2026"
+   },
+   {
+    "who": "Rahul Joshi",
+    "what": "scheduled Technical round 1 with Rajesh Bhatt",
+    "when": "6 Dec 2026"
+   },
+   {
+    "who": "Rajesh Bhatt",
+    "what": "submitted feedback: Strong hire",
+    "when": "10 Dec 2026"
+   }
+  ],
+  "other_applications": [],
+  "bgv": {
+   "status": "In progress",
+   "agency": "VerifyRight Services",
+   "initiated_on": "8 Dec 2026",
+   "items": [
+    {
+     "check": "Identity (Aadhaar, PAN)",
+     "status": "In progress"
+    },
+    {
+     "check": "Education",
+     "status": "Pending"
+    },
+    {
+     "check": "Employment (last 2)",
+     "status": "Pending"
+    },
+    {
+     "check": "Criminal record",
+     "status": "Pending"
+    }
+   ]
+  }
+ },
+ {
+  "job_applicant": "HR-APP-2026-00426",
+  "summary": "Risk analyst with 3 years across insurance and lending. Experienced in IFRS 9 and regulatory reporting.",
+  "education": [
+   {
+    "degree": "MBA, Finance",
+    "institute": "NMIMS, Mumbai",
+    "year": 2016
+   },
+   {
+    "degree": "B.Com",
+    "institute": "University of Pune",
+    "year": 2013
+   }
+  ],
+  "work_history": [
+   {
+    "company": "Mahindra Finance",
+    "title": "Manager, Credit Risk",
+    "from": "Apr 2020",
+    "to": "Present"
+   },
+   {
+    "company": "Axis Bank",
+    "title": "Senior Analyst",
+    "from": "Jul 2016",
+    "to": "Mar 2020"
+   }
+  ],
+  "skills": [
+   "Credit scoring",
+   "IFRS 9",
+   "SQL",
+   "Python",
+   "Basel III",
+   "Portfolio monitoring"
+  ],
+  "screening_answers": [
+   {
+    "question": "Do you have experience with IFRS 9 expected credit loss modelling?",
+    "answer": "Yes, 4 years",
+    "score": 5
+   },
+   {
+    "question": "Current notice period?",
+    "answer": "30 days",
+    "score": 3
+   },
+   {
+    "question": "Willing to relocate to Mumbai?",
+    "answer": "Yes",
+    "score": 5
+   },
+   {
+    "question": "Expected CTC (lakhs)?",
+    "answer": "13",
+    "score": 4
+   }
+  ],
+  "screening_score": 78,
+  "screening_result": "Shortlisted",
+  "notes": [
+   {
+    "who": "Kavita Deshmukh",
+    "text": "Referred by Meera Iyer. Prefers hybrid.",
+    "when": "6 Dec 2026, 11:20 am"
+   },
+   {
+    "who": "Rahul Joshi",
+    "text": "@Kavita Deshmukh checked references, all positive.",
+    "when": "9 Dec 2026, 04:05 pm"
+   }
+  ],
+  "timeline": [
+   {
+    "who": "System",
+    "what": "created the application from Careers page",
+    "when": "28 Nov 2026"
+   },
+   {
+    "who": "Kavita Deshmukh",
+    "what": "moved stage Applied to Screening",
+    "when": "30 Nov 2026"
+   },
+   {
+    "who": "Kavita Deshmukh",
+    "what": "moved stage Screening to Shortlisted",
+    "when": "3 Dec 2026"
+   },
+   {
+    "who": "Rahul Joshi",
+    "what": "scheduled Technical round 1 with Rajesh Bhatt",
+    "when": "6 Dec 2026"
+   },
+   {
+    "who": "Rajesh Bhatt",
+    "what": "submitted feedback: Strong hire",
+    "when": "10 Dec 2026"
+   }
+  ],
+  "other_applications": [],
+  "bgv": {
+   "status": "Clear",
+   "agency": "VerifyRight Services",
+   "initiated_on": "8 Dec 2026",
+   "items": [
+    {
+     "check": "Identity (Aadhaar, PAN)",
+     "status": "Clear"
+    },
+    {
+     "check": "Education",
+     "status": "Clear"
+    },
+    {
+     "check": "Employment (last 2)",
+     "status": "Clear"
+    },
+    {
+     "check": "Criminal record",
+     "status": "Clear"
+    }
+   ]
+  }
+ }
+]

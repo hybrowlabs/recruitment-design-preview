@@ -1,0 +1,98 @@
+[
+ {
+  "name": "HR-REF-2026-0001",
+  "referrer": "Deepa Krishnan",
+  "referral_name": "Ritika Anand",
+  "job_opening": "HR-OPEN-2026-0001",
+  "job_title": "Senior Credit Risk Analyst",
+  "status": "Submitted",
+  "referred_on": "2026-12-01",
+  "bonus_lakhs": null,
+  "relationship": "Relative",
+  "notes": "Strong fit for the role."
+ },
+ {
+  "name": "HR-REF-2026-0002",
+  "referrer": "Manish Tiwari",
+  "referral_name": "Sameer Kulkarni",
+  "job_opening": "HR-OPEN-2026-0002",
+  "job_title": "Branch Sales Manager",
+  "status": "Under review",
+  "referred_on": "2026-12-02",
+  "bonus_lakhs": null,
+  "relationship": "Relative",
+  "notes": "Strong fit for the role."
+ },
+ {
+  "name": "HR-REF-2026-0003",
+  "referrer": "Pooja Sethi",
+  "referral_name": "Fatima Sheikh",
+  "job_opening": "HR-OPEN-2026-0003",
+  "job_title": "Full Stack Developer (React, Python)",
+  "status": "Interview",
+  "referred_on": "2026-12-03",
+  "bonus_lakhs": null,
+  "relationship": "Classmate",
+  "notes": "Strong fit for the role."
+ },
+ {
+  "name": "HR-REF-2026-0004",
+  "referrer": "Karthik Subramaniam",
+  "referral_name": "Gopal Krishnan",
+  "job_opening": "HR-OPEN-2026-0005",
+  "job_title": "Data Engineer",
+  "status": "Hired",
+  "referred_on": "2026-12-04",
+  "bonus_lakhs": 0.5,
+  "relationship": "Ex-colleague",
+  "notes": "Strong fit for the role."
+ },
+ {
+  "name": "HR-REF-2026-0005",
+  "referrer": "Rajesh Bhatt",
+  "referral_name": "Nitin Bajpai",
+  "job_opening": "HR-OPEN-2026-0004",
+  "job_title": "Collections Team Lead",
+  "status": "Rejected",
+  "referred_on": "2026-12-05",
+  "bonus_lakhs": null,
+  "relationship": "Friend",
+  "notes": "Strong fit for the role."
+ },
+ {
+  "name": "HR-REF-2026-0006",
+  "referrer": "Anita Pillai",
+  "referral_name": "Aishwarya Menon",
+  "job_opening": "HR-OPEN-2026-0007",
+  "job_title": "Customer Service Executive",
+  "status": "Bonus paid",
+  "referred_on": "2026-12-06",
+  "bonus_lakhs": 0.5,
+  "relationship": "Classmate",
+  "notes": "Strong fit for the role."
+ },
+ {
+  "name": "HR-REF-2026-0007",
+  "referrer": "Farhan Qureshi",
+  "referral_name": "Pranjal Deshmukh",
+  "job_opening": "HR-OPEN-2026-0008",
+  "job_title": "Compliance Manager",
+  "status": "Under review",
+  "referred_on": "2026-12-07",
+  "bonus_lakhs": null,
+  "relationship": "Classmate",
+  "notes": "Strong fit for the role."
+ },
+ {
+  "name": "HR-REF-2026-0008",
+  "referrer": "Lakshmi Narayanan",
+  "referral_name": "Harleen Kaur",
+  "job_opening": "HR-OPEN-2026-0011",
+  "job_title": "Operations Analyst",
+  "status": "Submitted",
+  "referred_on": "2026-12-08",
+  "bonus_lakhs": null,
+  "relationship": "Friend",
+  "notes": "Strong fit for the role."
+ }
+]

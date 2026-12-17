@@ -1,0 +1,170 @@
+[
+ {
+  "name": "HR-BGV-2026-0001",
+  "job_applicant": "HR-APP-2026-00425",
+  "applicant_name": "Surbhi Das",
+  "agency": "VerifyRight Services",
+  "status": "Clear",
+  "initiated_on": "2026-12-03",
+  "report": "BGV_HR-APP-2026-00425.pdf",
+  "checks": [
+   {
+    "check": "Identity (Aadhaar, PAN)",
+    "status": "Clear"
+   },
+   {
+    "check": "Education",
+    "status": "Clear"
+   },
+   {
+    "check": "Employment (last 2)",
+    "status": "Clear"
+   },
+   {
+    "check": "Criminal record",
+    "status": "Clear"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "name": "HR-BGV-2026-0002",
+  "job_applicant": "HR-APP-2026-00426",
+  "applicant_name": "Rohit Raghunathan",
+  "agency": "VerifyRight Services",
+  "status": "In progress",
+  "initiated_on": "2026-12-04",
+  "report": "BGV_HR-APP-2026-00426.pdf",
+  "checks": [
+   {
+    "check": "Identity (Aadhaar, PAN)",
+    "status": "Clear"
+   },
+   {
+    "check": "Education",
+    "status": "In progress"
+   },
+   {
+    "check": "Employment (last 2)",
+    "status": "In progress"
+   },
+   {
+    "check": "Criminal record",
+    "status": "Clear"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "name": "HR-BGV-2026-0003",
+  "job_applicant": "HR-APP-2026-00427",
+  "applicant_name": "Divya Agarwal",
+  "agency": "VerifyRight Services",
+  "status": "Insufficient",
+  "initiated_on": "2026-12-05",
+  "report": "BGV_HR-APP-2026-00427.pdf",
+  "checks": [
+   {
+    "check": "Identity (Aadhaar, PAN)",
+    "status": "Clear"
+   },
+   {
+    "check": "Education",
+    "status": "Insufficient"
+   },
+   {
+    "check": "Employment (last 2)",
+    "status": "Clear"
+   },
+   {
+    "check": "Criminal record",
+    "status": "Insufficient"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "name": "HR-BGV-2026-0004",
+  "job_applicant": "HR-APP-2026-00445",
+  "applicant_name": "Bhavna Sheikh",
+  "agency": "VerifyRight Services",
+  "status": "Discrepancy",
+  "initiated_on": "2026-12-06",
+  "report": "BGV_HR-APP-2026-00445.pdf",
+  "checks": [
+   {
+    "check": "Identity (Aadhaar, PAN)",
+    "status": "Clear"
+   },
+   {
+    "check": "Education",
+    "status": "Discrepancy"
+   },
+   {
+    "check": "Employment (last 2)",
+    "status": "Discrepancy"
+   },
+   {
+    "check": "Criminal record",
+    "status": "Clear"
+   }
+  ],
+  "remarks": "Designation mismatch with previous employer letter"
+ },
+ {
+  "name": "HR-BGV-2026-0005",
+  "job_applicant": "HR-APP-2026-00446",
+  "applicant_name": "Naveen Chawla",
+  "agency": "VerifyRight Services",
+  "status": "Clear",
+  "initiated_on": "2026-12-07",
+  "report": "BGV_HR-APP-2026-00446.pdf",
+  "checks": [
+   {
+    "check": "Identity (Aadhaar, PAN)",
+    "status": "Clear"
+   },
+   {
+    "check": "Education",
+    "status": "Clear"
+   },
+   {
+    "check": "Employment (last 2)",
+    "status": "Clear"
+   },
+   {
+    "check": "Criminal record",
+    "status": "Clear"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "name": "HR-BGV-2026-0006",
+  "job_applicant": "HR-APP-2026-00447",
+  "applicant_name": "Lavanya Jain",
+  "agency": "VerifyRight Services",
+  "status": "Not initiated",
+  "initiated_on": null,
+  "report": null,
+  "checks": [
+   {
+    "check": "Identity (Aadhaar, PAN)",
+    "status": "Clear"
+   },
+   {
+    "check": "Education",
+    "status": "Pending"
+   },
+   {
+    "check": "Employment (last 2)",
+    "status": "Clear"
+   },
+   {
+    "check": "Criminal record",
+    "status": "Clear"
+   }
+  ],
+  "remarks": ""
+ }
+]

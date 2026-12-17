@@ -1,0 +1,72 @@
+{
+ "company": "Meridian Finserv Ltd",
+ "recruiters": [
+  "Kavita Deshmukh",
+  "Rahul Joshi",
+  "Neha Bansal"
+ ],
+ "hiringManagers": [
+  "Sanjay Rao",
+  "Meera Iyer",
+  "Vikram Chauhan",
+  "Anita Pillai",
+  "Tarun Malhotra"
+ ],
+ "taHead": "Sunil Menon",
+ "hrbp": [
+  "Farhan Qureshi",
+  "Lakshmi Narayanan"
+ ],
+ "hrOps": [
+  "Deepa Krishnan",
+  "Manish Tiwari"
+ ],
+ "interviewers": [
+  "Sanjay Rao",
+  "Meera Iyer",
+  "Vikram Chauhan",
+  "Anita Pillai",
+  "Tarun Malhotra",
+  "Rajesh Bhatt",
+  "Pooja Sethi",
+  "Karthik Subramaniam"
+ ],
+ "cities": [
+  "Mumbai",
+  "Pune",
+  "Bengaluru",
+  "Hyderabad",
+  "Chennai"
+ ],
+ "stages": [
+  "Applied",
+  "Screening",
+  "Shortlisted",
+  "Interview round 1",
+  "Interview round 2",
+  "Pre-offer",
+  "Offer",
+  "Offer accepted",
+  "Joined",
+  "Rejected",
+  "On hold",
+  "Withdrawn"
+ ],
+ "rejectionReasons": [
+  "Skills mismatch",
+  "Compensation expectations",
+  "Notice period too long",
+  "Failed technical round",
+  "Culture fit",
+  "Position filled"
+ ],
+ "sources": [
+  "Careers page",
+  "Job board",
+  "Referral",
+  "Agency",
+  "LinkedIn",
+  "Campus",
+  "Walk-in"
+ ]
+}
